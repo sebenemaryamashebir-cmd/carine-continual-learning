@@ -161,6 +161,7 @@ The repository contains the experiment notebooks and three project archives corr
 carine-continual-learning/
 │
 ├── README.md
+├── AI_Usage_Declaration.docx
 │
 ├── experiment_1_baseline.ipynb
 ├── experiment_2_replay_configuration_comparison.ipynb
@@ -168,7 +169,10 @@ carine-continual-learning/
 │
 ├── cl_replay_project_round1.zip
 ├── cl_replay_project_round2.zip
-└── cl_replay_project_round3.zip
+├── cl_replay_project_round3.zip
+│
+├── cl_replay_results_round2.zip
+└── cl_replay_results_round3.zip
 ```
 
 Each ZIP archive contains the corresponding project files, including:
